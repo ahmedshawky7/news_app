@@ -1,0 +1,15 @@
+{
+    "explore": "Explore",
+    "search": "Search",
+    "home": "Home",
+    "about": "About",
+    "travel": "Travel",
+    "technology": "Technology",
+    "business": "Business",
+    "entertainment": "Entertainment",
+    "cancel": "Cancel",
+    "no_results": "No results found",
+    "something_went_wrong": "Something went wrong",
+    "retry": "Retry",
+    "no_internet": "No internet connection"
+}

@@ -1,0 +1,15 @@
+{
+    "explore": "استكشاف",
+    "search": "بحث",
+    "home": "الصفحة الرئيسية",
+    "about": "حول",
+    "travel": "سفر",
+    "technology": "تكنولوجيا",
+    "business": "أعمال",
+    "entertainment": "ترفيه",
+    "cancel": "إلغاء",
+    "no_results": "لم يتم العثور على نتائج",
+    "something_went_wrong": "حدث خطأ ما",
+    "retry": "إعادة المحاولة",
+    "no_internet": "لا يوجد اتصال بالإنترنت"
+}
